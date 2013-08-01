@@ -9,7 +9,7 @@ This page will describe how users can develop custom nodes for using them in Dyn
 ## Prerequisites
 Vasari 3 or Revit 2014 and Dynamo 0.5.2
 
-[MS Visual Studio 2012 Express](http://www.microsoft.com/visualstudio/eng/products/visual-studio-express-products) or better
+[MS Visual Studio 2012 Express - Desktop](http://www.microsoft.com/visualstudio/eng/downloads#d-express-windows-desktop) or better
 
 ## Steps to take
 Download Project DynamoNode
