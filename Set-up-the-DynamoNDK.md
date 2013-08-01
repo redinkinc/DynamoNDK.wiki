@@ -8,7 +8,7 @@ The Dynamo NDK runs on Windows 7 and 8, 32 and 64 bit.
 
 ## Preparation
 
-You need to download and install [MS Visual Studio 2012 Express - Desktop](http://www.microsoft.com/visualstudio/eng/downloads#d-express-windows-desktop) or better.
+You need to download and install the free available [MS Visual Studio 2012 Express - Desktop](http://www.microsoft.com/visualstudio/eng/downloads#d-express-windows-desktop) or better.
 
 ## Steps to take
 
