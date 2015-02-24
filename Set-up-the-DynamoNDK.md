@@ -16,7 +16,7 @@ After doing this, you can download the [DynamoNdk-master.zip](https://github.com
 
 You can then run Visual Studio 2013 Express. 
 
-# Attetion! You have to run Visual Studio as Administrator because it will build its solution to C:\Program Files\Dynamo. Therefore you need Administrative rights!
+### Attetion! You have to run Visual Studio as Administrator because it will build its solution to C:\Program Files\Dynamo. Therefore you need Administrative rights!
 
 When you click "Open File" you should see the DynamoNDK-master folder. Open it and load the DynamoNodeDK Projekt File.
 After you loaded the page, there will be an empty Project. You can open the code via double-clicking on any .cs file in the Solution Explorer on the right side. 
